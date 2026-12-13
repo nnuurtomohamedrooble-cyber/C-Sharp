@@ -1,0 +1,11 @@
+C:\Users\hp\Documents\C-Sharp\chapter5 Method\practice1\bin\Debug\practice1.exe.config
+C:\Users\hp\Documents\C-Sharp\chapter5 Method\practice1\bin\Debug\practice1.exe
+C:\Users\hp\Documents\C-Sharp\chapter5 Method\practice1\bin\Debug\practice1.pdb
+C:\Users\hp\Documents\C-Sharp\chapter5 Method\practice1\obj\Debug\practice1.csproj.AssemblyReference.cache
+C:\Users\hp\Documents\C-Sharp\chapter5 Method\practice1\obj\Debug\practice1.Form1.resources
+C:\Users\hp\Documents\C-Sharp\chapter5 Method\practice1\obj\Debug\practice1.Properties.Resources.resources
+C:\Users\hp\Documents\C-Sharp\chapter5 Method\practice1\obj\Debug\practice1.csproj.GenerateResource.cache
+C:\Users\hp\Documents\C-Sharp\chapter5 Method\practice1\obj\Debug\practice1.csproj.CoreCompileInputs.cache
+C:\Users\hp\Documents\C-Sharp\chapter5 Method\practice1\obj\Debug\practice1.exe
+C:\Users\hp\Documents\C-Sharp\chapter5 Method\practice1\obj\Debug\practice1.pdb
+C:\Users\hp\Documents\C-Sharp\chapter5 Method\practice1\obj\Debug\practice1.exe.config
